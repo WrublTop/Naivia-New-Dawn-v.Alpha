@@ -1,0 +1,15 @@
+﻿.vs/
+.idea/
+bin/
+obj/
+TestResults/
+BenchmarkDotNet.Artifacts/
+Saves/
+release/
+*.user
+*.suo
+*.cache
+*.log
+# Local release artifacts (do not commit)
+Naivia-New-Dawn-Alpha-win-x64.zip
+

@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dir:*)",
+      "Bash(del GameData.cs)",
+      "Bash(wc:*)",
+      "Bash(dotnet test:*)",
+      "Bash(mkdir:*)",
+      "Bash(move Tests*.cs \"..\\\\C#_Programming_Project.Tests\" 2>nul || echo \"Files moved or not found\")",
+      "Bash(git add:*)",
+      "Bash(timeout 30 dotnet run:*)",
+      "Bash(timeout 15 dotnet run:*)",
+      "Bash(timeout 25 bash -c:*)",
+      "Bash(timeout 5 dotnet run:*)",
+      "Bash(cd:*)",
+      "Bash(timeout 30 bash:*)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 15 bash:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nFix critical crash in title screen when using piped/non-interactive input\n\nISSUE: Console.KeyAvailable throws InvalidOperationException when stdin is\nredirected \\(e.g., echo \"n\" | dotnet run\\) or in non-interactive terminals.\nThis prevented the New Game menu from functioning with piped input.\n\nFIX: Replace unsafe Console.KeyAvailable/Console.ReadKey with safe wrappers:\n- Use ConsoleHelper.IsKeyAvailable\\(\\) \\(already existed, was not being used\\)\n- Use ConsoleHelper.SafeReadKey\\(\\) for defensive null checking\n- Handle null return value gracefully by continuing loop\n\nSECONDARY FIX: Console.CursorTop fails after ANSI escape sequences. Replace\nwith calculated position from tracked currentLine variable.\n\nTESTING: Game now runs successfully with piped input without crashing.\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(timeout 30 dotnet test:*)",
+      "Bash(Select-Object -First 200)",
+      "Bash(grep:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

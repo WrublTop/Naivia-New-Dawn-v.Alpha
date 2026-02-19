@@ -1,0 +1,116 @@
+﻿# ╔══════════════════════════════════════════════════════════════════╗
+# ║       NAIVIA: NEW DAWN — Polski plik językowy                 ║
+# ╠══════════════════════════════════════════════════════════════════╣
+# ║  Tylko teksty UI. Tekst narracji/scen jest w klasach scen.    ║
+# ║  Klucze używają notacji z kropką. Zagnieżdżony YAML mapuje   ║
+# ║  się na "sekcja.klucz". {0}, {1}... to argumenty formatu.    ║
+# ║                                                                ║
+# ║  INSTRUKCJA: Przetłumacz wartości (po dwukropku) na polski.   ║
+# ║  Nie zmieniaj kluczy (przed dwukropkiem). Nie zmieniaj {0}.   ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+# ─────────────────────────── Menu Główne ─────────────────────────
+menu:
+  new_game: "NOWA GRA"
+  continue: "KONTYNUUJ"
+  load_game: "WCZYTAJ GRĘ"
+  options: "OPCJE"
+  credits: "AUTORZY"
+  exit: "WYJŚCIE"
+  footer: "(c) 2026 Naivia Studio"
+
+# ─────────────────────────── Ekran Opcji ─────────────────────────
+options:
+  text_speed: "Szybkość wyświetlania"
+  skip_typewriter: "Pomiń animację"
+  music_volume: "Głośność muzyki"
+  typewriter_volume: "Głośność efektów"
+  typewriter_sound: "Efekty dźwiękowe"
+  language: "Język"
+  back: "Powrót"
+  navigate: "Nawigacja"
+  adjust: "Dostosuj"
+  toggle: "Przełącz"
+  on: "ON"
+  off: "OFF"
+  speed_instant: "Błyskawicznie"
+  speed_fast: "Szybko"
+  speed_normal: "Normalnie"
+  speed_slow: "Wolno"
+  speed_very_slow: "Bardzo wolno"
+
+# ─────────────────────────── Autorzy ─────────────────────────────
+credits:
+  game_design: "Projekt gry i programowanie"
+  story_writing: "Fabuła i scenariusz"
+  special_thanks: "Podziękowania"
+  spectre_team: "Zespół Spectre.Console"
+  dotnet_community: "Społeczność .NET"
+  built_with: "Zbudowano w C# i .NET 8"
+  press_any_key: "Naciśnij dowolny klawisz, aby wrócić"
+  author: "Maciej Majgier"
+
+# ─────────────────────────── Zapis/Wczytywanie ───────────────────
+save:
+  save_to_slot: "ZAPISZ W SLOCIE {0}"
+  enter_name: "Podaj nazwę zapisu (lub naciśnij Enter dla 'Szybkiego zapisu'):"
+  game_saved: "GRA ZAPISANA"
+  save_failed: "ZAPIS NIE POWIÓDŁ SIĘ"
+  slot_info: "Slot {0}: {1}"
+  press_continue: "Naciśnij dowolny klawisz, aby kontynuować..."
+  slot_empty: "── Pusty ──"
+  quick_save: "Szybki zapis"
+  instructions: "Naciśnij [1-9] aby zapisać  |  [0/Esc] Anuluj"
+
+load:
+  instructions: "[1-9] Wczytaj  |  [D] Tryb usuwania  |  [0/Esc] Anuluj"
+  delete_mode: "TRYB USUWANIA"
+  delete_instructions: "[1-9] Usuń  |  [D] Wyjdź z usuwania  |  [0/Esc] Anuluj"
+  confirm_delete: "POTWIERDŹ USUNIĘCIE"
+  delete_confirm_prompt: "[Y] Usuń  |  [Dowolny klawisz] Anuluj"
+  slot_deleted: "Slot {0} usunięty"
+  slot_empty: "Slot {0} jest pusty"
+  cancelled: "Anulowano"
+
+# ─────────────────────────── UI Gry ──────────────────────────────
+ui:
+  no_active_scene: "Brak aktywnej sceny."
+  party_header: "───── DRUŻYNA ─────"
+  journal_header: "───── DZIENNIK ─────"
+  quests_header: "───── ZADANIA ─────"
+  hidden: "(ukryto)"
+  no_companions: "Brak towarzyszy"
+  none_active: "Brak aktywnych"
+  more_above: "▲ {0} więcej powyżej (PgUp)"
+  more_below: "▼ {0} więcej poniżej (PgDn)"
+  scroll_hint: "Użyj PgUp/PgDn aby przewijać, jeśli wybory są ucięte"
+  editing: "✎ EDYCJA:"
+  words_left: "(pozostało {0})  Ctrl+N zapisz"
+  empty_notebook: "Pusty (Ctrl+N aby pisać)"
+  ctrl_n_edit: "Ctrl+N aby edytować"
+  chapter_switch: "Ctrl+1/2/3 zmień rozdział"
+  chapter: "Rozdział {0}"
+  chapter_short: "Chp. {0}"
+  lore: "WPISY:"
+  locked: "(zablokowane)"
+
+# ─────────────────────────── Stany Zdrowia ───────────────────────
+health:
+  intact: "ZDROWY"
+  scratched: "DRAŚNIĘTY"
+  injured: "RANNY"
+  wounded: "CIĘŻKO RANNY"
+  critical: "KRYTYCZNY"
+  dying: "UMIERAJĄCY"
+  dead: "MARTWY"
+  unknown: "NIEZNANY"
+
+# ─────────────────────────── Domyślne Wartości Nowej Gry ─────────
+defaults:
+  player_name: "[?]"
+  quest_title: "DOTRZYJ DO POSIADŁOŚCI TORVETHA"
+  quest_desc: "Dotrzyj posiadłości Torvetha, by omówić szczegóły sprawy."
+  notebook_1_title: "Sivren ma siemdziesiąt pięć domów. Policzyłem dziś. Wczoraj było siedemdziesiąt cztery. Eldric wyszydził – \"źle liczyłeś\". Może. Ale która chata zniknęła? Nie pamiętam."
+  notebook_1_desc: "-"
+  notebook_2_title: "Eldric mówi, że Ryvian można rozpoznać po sposobie patrzenia. Nie po twarzy – po tym jak NIE mrugają. Sprawdziłem – ja też zapominam mrugać."
+  notebook_2_desc: "-"

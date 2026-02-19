@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BenchmarkSuite1/BenchmarkSuite1.csproj" />
+  <Project Path="C#_Programming_Project/C#_Programming_Project.csproj" />
+</Solution>

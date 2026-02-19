@@ -1,0 +1,158 @@
+﻿# ╔══════════════════════════════════════════════════════════════════╗
+# ║          NAIVIA: NEW DAWN — English Language File              ║
+# ╠══════════════════════════════════════════════════════════════════╣
+# ║  UI strings only. Narrative/scene text is in scene classes.    ║
+# ║  Keys use dot notation. Nested YAML maps to "section.key".    ║
+# ║  {0}, {1}... are format placeholders (used with Loc.Format).  ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+# ─────────────────────────── Main Menu ───────────────────────────
+menu:
+  new_game: "NEW GAME"
+  continue: "CONTINUE"
+  load_game: "LOAD GAME"
+  options: "OPTIONS"
+  credits: "CREDITS"
+  exit: "EXIT"
+  footer: "(c) 2026 Naivia Studio"
+
+# ─────────────────────────── Options Screen ──────────────────────
+options:
+  text_speed: "Text Speed"
+  skip_typewriter: "Skip Typewriter"
+  music_volume: "Music Volume"
+  typewriter_volume: "Typewriter Volume"
+  typewriter_sound: "Typewriter Sound"
+  language: "Language"
+  back: "Back"
+  navigate: "Navigate"
+  adjust: "Adjust"
+  toggle: "Toggle"
+  on: "ON"
+  off: "OFF"
+  # Text speed preset names
+  speed_instant: "Instant"
+  speed_fast: "Fast"
+  speed_normal: "Normal"
+  speed_slow: "Slow"
+  speed_very_slow: "Very Slow"
+
+# ─────────────────────────── Credits ─────────────────────────────
+credits:
+  game_design: "Game Design & Development"
+  story_writing: "Story & Writing"
+  special_thanks: "Special Thanks"
+  spectre_team: "The Spectre.Console Team"
+  dotnet_community: "The .NET Community"
+  built_with: "Built with C# and .NET 8"
+  press_any_key: "Press any key to return"
+  author: "Maciej Majgier"
+
+# ─────────────────────────── Save/Load System ────────────────────
+save:
+  save_to_slot: "SAVE TO SLOT {0}"
+  enter_name: "Enter save name (or press Enter for 'Quick Save'):"
+  game_saved: "GAME SAVED"
+  save_failed: "SAVE FAILED"
+  slot_info: "Slot {0}: {1}"
+  press_continue: "Press any key to continue..."
+  slot_empty: "── Empty ──"
+  quick_save: "Quick Save"
+  instructions: "Press [1-9] to save  |  [0/Esc] Cancel"
+
+load:
+  instructions: "[1-9] Load  |  [D] Delete mode  |  [0/Esc] Cancel"
+  delete_mode: "DELETE MODE"
+  delete_instructions: "[1-9] Delete  |  [D] Exit delete mode  |  [0/Esc] Cancel"
+  confirm_delete: "CONFIRM DELETE"
+  delete_confirm_prompt: "[Y] Delete  |  [Any key] Cancel"
+  slot_deleted: "Slot {0} deleted"
+  slot_empty: "Slot {0} is empty"
+  cancelled: "Cancelled"
+
+# ─────────────────────────── Game UI ─────────────────────────────
+ui:
+  no_active_scene: "No active scene."
+  party_header: "───── PARTY ─────"
+  journal_header: "───── JOURNAL ─────"
+  quests_header: "───── QUESTS ─────"
+  hidden: "(hidden)"
+  no_companions: "No companions"
+  none_active: "None active"
+  more_above: "▲ {0} more above (PgUp)"
+  more_below: "▼ {0} more below (PgDn)"
+  scroll_hint: "Use PgUp/PgDn to scroll if choices are cut off"
+  editing: "✎ EDITING:"
+  words_left: "({0} left)  Ctrl+N save"
+  empty_notebook: "Empty (Ctrl+N to write)"
+  ctrl_n_edit: "Ctrl+N to edit"
+  chapter_switch: "Ctrl+1/2/3 switch chapters"
+  chapter: "Chapter {0}"
+  chapter_short: "Ch{0}"
+  lore: "Lore:"
+  locked: "(locked)"
+
+# ─────────────────────────── Health States ───────────────────────
+health:
+  intact: "INTACT"
+  scratched: "SCRATCHED"
+  injured: "INJURED"
+  wounded: "WOUNDED"
+  critical: "CRITICAL"
+  dying: "DYING"
+  dead: "DEAD"
+  unknown: "UNKNOWN"
+
+# ─────────────────────────── New Game Defaults ───────────────────
+defaults:
+  player_name: "Adventurer"
+  quest_title: "Get to the Cathedral City:"
+  quest_desc: "Reach Cathedral City before nightfall to gear up."
+  notebook_1_title: "Welcome to the adventure!"
+  notebook_1_desc: "This is your first note."
+  notebook_2_title: "Road to Cathedral City"
+  notebook_2_desc: "Track your journey and jot down clues before you reach the city."
+
+# ─────────────────────────── Prompt Bar ──────────────────────────
+prompt:
+  navigate: "↑↓ Navigate"
+  select: "Enter Select"
+  scroll: "PgUp/Dn Scroll"
+  continue: "S Continue"
+  skip: "Space Skip"
+  quests: "Q Quests"
+  party: "T Party"
+  journal: "N Journal"
+  quick_save: "F5 Quick"
+  save: "F6 Save"
+  load: "F9 Load"
+  note: "Ctrl+N Note"
+  chapter_keys: "Ctrl+1/2/3 Chapter"
+
+# ─────────────────────────── Dual Stream ─────────────────────────
+dual_stream:
+  the_world: "◀ THE WORLD"
+  inner_voice: "THE INNER VOICE ▶"
+  hold_left: "Hold ◀ to listen..."
+  hold_right: "Hold ▶ to listen..."
+  hold_world: "Hold ◀ The World"
+  hold_inner: "Hold ▶ The Inner Voice"
+  both_fade: "Both voices fade..."
+
+# ─────────────────────────── Skill Checks ────────────────────────
+checks:
+  trivial: "Trivial"
+  unwavering: "Unwavering"
+  hesitant: "Hesitant"
+  against_reason: "Against Reason"
+  in_desperation: "In Desperation"
+  beyond_possible: "Beyond Possible"
+  passed: "You passed the check."
+  failed: "You failed the check."
+
+# ─────────────────────────── Demo / System ───────────────────────
+system:
+  demo_thanks: "Thank you for playing the Naivia: New Dawn demo!"
+  demo_end: "This is the end of the current narrative content."
+  return_to_menu: "Return to Main Menu"
+  loading: "Loading..."
